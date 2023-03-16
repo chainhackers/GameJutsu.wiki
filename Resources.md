@@ -1,0 +1,1 @@
+[ТЗ на Дизайн ](https://docs.google.com/document/d/1yzEWgH4ppWMJjswbKLjsNdeuDVQgNSZ-lJ8zoKGrOcY/edit?usp=sharing)
